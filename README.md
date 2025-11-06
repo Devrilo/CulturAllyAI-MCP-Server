@@ -273,8 +273,8 @@ Converts ISO 8601 datetime to YYYY-MM-DD format.
 ### Setup
 
 ```bash
-# Clone the repository (after GitHub push - coming soon!)
-git clone https://github.com/marcinswajgier/CulturAllyAI-MCP-Server.git
+# Clone the repository
+git clone https://github.com/Devrilo/CulturAllyAI-MCP-Server.git
 cd CulturAllyAI-MCP-Server
 
 # Install dependencies
