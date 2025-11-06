@@ -1,0 +1,11 @@
+name = "culturallyai-mcp-server"
+main = "dist/cloudflare.js"
+compatibility_date = "2024-09-25"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+# MVP - no environment variables required
+# No database access, no AI generation, no authentication
+# All data is static and embedded in the code
